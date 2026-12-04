@@ -361,13 +361,19 @@ FOREVER & ALWAYS
   position:fixed;
   inset:0;
   z-index:10000;
-  overflow:hidden;
-  background:
-    radial-gradient(ellipse at 50% 45%,#4a101b 0%,#2a080f 72%,#1b050a 100%);
-  color:#f2d9a6;
-  font-family:'Cormorant Garamond',Georgia,serif;
+  overflow:auto;
+  background:#f6f0e6;
+  color:#493238;
+  font-family:Georgia,"Times New Roman",serif;
   box-sizing:border-box;
   text-align:center;
+}
+  #futureScene .gold-border,
+#futureScene .gold-border-inner,
+#futureScene .corner-detail,
+#futureScene .flower,
+#futureScene .seal {
+  display:none;
 }
 
 #futureScene * {
@@ -473,7 +479,7 @@ FOREVER & ALWAYS
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(32px, 8vw, 46px);
   font-weight: normal;
-  font-style: italic;
+  font-style: normal;
   line-height: 1.4;
   color: #f1d9a5;
   margin: 0 0 28px;
